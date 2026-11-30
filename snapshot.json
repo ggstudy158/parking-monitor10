@@ -1,37 +1,14 @@
 {
-  "ts": "2026-11-30 03:28:46",
+  "ts": "2026-11-30 14:13:20",
   "platePay": {
-    "currentAmount": "2.00",
-    "orderId": "2026113011284807529107",
-    "historyCountHint": "2",
+    "currentAmount": "0",
+    "orderId": "2026113022132137561010",
+    "historyCountHint": null,
     "plateNo": "湘ADG3397"
   },
   "arrears": {
-    "arrearsList": [
-      {
-        "arrearsAmount": 1.0,
-        "driveInTime": "2026-10-** 17:48:12",
-        "driveOutTime": "2026-10-** 18:45:19",
-        "id": 10066933103,
-        "parkingNo": "J3162030",
-        "parkingTime": "57分7秒",
-        "plateColor": 3,
-        "plateNo": "湘AD*3397",
-        "roadName": "黄**"
-      },
-      {
-        "arrearsAmount": 1.0,
-        "driveInTime": "2026-08-** 14:34:25",
-        "driveOutTime": "2026-08-** 15:20:19",
-        "id": 10060561374,
-        "parkingNo": "J3162063",
-        "parkingTime": "45分54秒",
-        "plateColor": 3,
-        "plateNo": "湘AD*3397",
-        "roadName": "黄**"
-      }
-    ],
-    "historyAmount": "2.00",
-    "historyCount": "2"
+    "arrearsList": [],
+    "historyAmount": "0",
+    "historyCount": "0"
   }
 }
